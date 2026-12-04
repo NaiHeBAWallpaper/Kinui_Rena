@@ -1,3 +1,5 @@
+![Kinui Rena wallpaper preview](assets/loading.jpg)
+
 # Kinui Rena
 
 A Blue Archive web wallpaper for Wallpaper Engine.
